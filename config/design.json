@@ -1,0 +1,22 @@
+{
+  "seed": 20261202,
+  "min_population": 15,
+  "site_call": 0.95,
+  "sample_call": 0.95,
+  "held_population_call": 0.90,
+  "identity_screen": 0.98,
+  "identity_confirm": 0.99,
+  "identity_min_joint_fraction": 0.9,
+  "identity_screen_sites": 2000,
+  "fold_count": 3,
+  "densities": [100, 250, 500, 1000, 3000, 5000, 10000],
+  "panel_repeats": 30,
+  "random_repeats": 1000,
+  "retention_percent": [50, 30],
+  "outlier_mad_multiplier": 3.5,
+  "bootstrap_repeats": 5000,
+  "exact_targets": 4,
+  "exact_densities": ["500", "Full"],
+  "commercial_breeds": ["Duroc", "Landrace", "LargeWhite", "Pietrain"],
+  "commercial_countries": ["USA", "Denmark", "Netherlands", "Finland", "Norway", "Spain", "Germany"]
+}
